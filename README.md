@@ -2,7 +2,7 @@
 
 <a href="https://hits.sh/github.com/gaIlavich/"><img alt="Hits" src="https://hits.sh/github.com/gaIlavich.svg?label=%E2%99%AC%E2%99%A9%E2%99%AA%E2%99%A9&color=187d51&labelColor=1a1a1a"/></a>
 
-♩♪♩♬ ׂׂૢ !? ׂׂૢ ♬♩♪♩
+♩♪♩♬ ׂׂૢ  ! ?  ׂׂૢ ♬♩♪♩
 
 <img width="400" height="600" alt="710e82127eb02bd142691719ab70d453" src="https://github.com/user-attachments/assets/809bb53c-fdd8-4012-812b-cd4b7bde2c8f" />
 
