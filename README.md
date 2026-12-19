@@ -15,9 +15,10 @@
 
 
 
+
 ==========
 <p>♬ links ♬</p>
-=======
+
 <br>
 
 <a href="https://pronouns.cc/@Itsuka">Prns Page</a>
@@ -25,3 +26,9 @@
 <a href="https://itsitsuka.straw.page/">Strawpage</a>
 　♪　
 <a href="https://lastseendead.atabook.org/">ATAbook</a>
+
+<br>
+
+====
+
+Full creds 2 @jiuyesang , @Hanaseto_0913 , for the artwork used!
